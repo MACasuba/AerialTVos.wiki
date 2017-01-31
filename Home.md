@@ -1,2 +1,2 @@
-
-![screen](https://raw.githubusercontent.com/MACasuba/AerialTVos/aerial-tv/xcode/screen.png)
+screenshot of my AerialTVos project
+![screenshot](https://github.com/MACasuba/AerialTVos/blob/master/aerial-tv/xcode/screen.png)
